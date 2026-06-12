@@ -5,7 +5,7 @@ import App from '../App';
 describe('UI rendering', () => {
   it('renders the title', async () => {
     await render(<App />);
-    expect(screen.getByText('HowMuchAh')).toBeTruthy();
+    expect(screen.getByText('HowMuchWor')).toBeTruthy();
   });
 
   it('renders all 8 currency options', async () => {

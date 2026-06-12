@@ -1,4 +1,4 @@
-package com.howmuchah
+package com.howmuchwor
 
 import android.app.Application
 import com.facebook.react.PackageList

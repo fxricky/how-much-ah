@@ -47,7 +47,7 @@ function App() {
       <ScrollView
         contentContainerStyle={styles.container}
         keyboardShouldPersistTaps="handled">
-        <Text style={styles.title}>HowMuchAh</Text>
+        <Text style={styles.title}>HowMuchWor</Text>
 
         <Text style={styles.label}>Currency</Text>
         <View style={styles.chipRow}>

@@ -1,4 +1,4 @@
-# HowMuchAh
+# HowMuchWor
 
 A minimalist bill-splitting calculator. Enter the total price and number of people, tap **Calculate**, and see how much each person pays.
 

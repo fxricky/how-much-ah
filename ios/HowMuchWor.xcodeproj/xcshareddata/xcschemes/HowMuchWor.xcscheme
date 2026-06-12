@@ -15,9 +15,9 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "13B07F861A680F5B00A75B9A"
-               BuildableName = "HowMuchAh.app"
-               BlueprintName = "HowMuchAh"
-               ReferencedContainer = "container:HowMuchAh.xcodeproj">
+               BuildableName = "HowMuchWor.app"
+               BlueprintName = "HowMuchWor"
+               ReferencedContainer = "container:HowMuchWor.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
       </BuildActionEntries>
@@ -33,9 +33,9 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "00E356ED1AD99517003FC87E"
-               BuildableName = "HowMuchAhTests.xctest"
-               BlueprintName = "HowMuchAhTests"
-               ReferencedContainer = "container:HowMuchAh.xcodeproj">
+               BuildableName = "HowMuchWorTests.xctest"
+               BlueprintName = "HowMuchWorTests"
+               ReferencedContainer = "container:HowMuchWor.xcodeproj">
             </BuildableReference>
          </TestableReference>
       </Testables>
@@ -55,9 +55,9 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "13B07F861A680F5B00A75B9A"
-            BuildableName = "HowMuchAh.app"
-            BlueprintName = "HowMuchAh"
-            ReferencedContainer = "container:HowMuchAh.xcodeproj">
+            BuildableName = "HowMuchWor.app"
+            BlueprintName = "HowMuchWor"
+            ReferencedContainer = "container:HowMuchWor.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </LaunchAction>
@@ -72,9 +72,9 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "13B07F861A680F5B00A75B9A"
-            BuildableName = "HowMuchAh.app"
-            BlueprintName = "HowMuchAh"
-            ReferencedContainer = "container:HowMuchAh.xcodeproj">
+            BuildableName = "HowMuchWor.app"
+            BlueprintName = "HowMuchWor"
+            ReferencedContainer = "container:HowMuchWor.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </ProfileAction>
